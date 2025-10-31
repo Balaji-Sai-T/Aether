@@ -1,0 +1,36 @@
+version: '3.8'
+services:
+  core1:
+    build: ./core
+    container_name: aether_core1
+    environment:
+      - NODE_ID=node1
+      - NODE_ADDR=0.0.0.0:9001
+    ports:
+      - "9001:9001"
+  core2:
+    build: ./core
+    container_name: aether_core2
+    environment:
+      - NODE_ID=node2
+      - NODE_ADDR=0.0.0.0:9002
+    ports:
+      - "9002:9002"
+  core3:
+    build: ./core
+    container_name: aether_core3
+    environment:
+      - NODE_ID=node3
+      - NODE_ADDR=0.0.0.0:9003
+    ports:
+      - "9003:9003"
+  agent:
+    build: ./agent
+    container_name: aether_agent
+    ports:
+      - "8002:8002"
+  scheduler:
+    build: ./scheduler
+    container_name: aether_scheduler
+    ports:
+      - "8003:8003"

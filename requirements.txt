@@ -1,0 +1,18 @@
+# === Core SDK ===
+requests==2.32.3            # REST API client for backend communication
+pydantic==2.7.4             # Data validation & serialization
+typer==0.12.3               # CLI framework (modern alternative to Click)
+rich==13.9.1                # Beautiful console output, progress bars, colors
+
+# === Optional: Task Serialization (if you use protobufs in Go backend) ===
+protobuf==5.28.2            # For data interchange between Go <-> Python
+
+# === Docker Integration (for local cluster demos) ===
+docker==7.1.0               # Control Docker from Python CLI tools
+
+# === Testing & Dev Tools ===
+pytest==8.3.3               # Unit testing
+pytest-cov==5.0.0           # Code coverage for tests
+black==24.8.0               # Auto code formatter
+mypy==1.11.1                # Static type checker
+ruff==0.7.3                 # Linter for clean code

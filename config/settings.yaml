@@ -1,0 +1,11 @@
+cluster:
+  nodes:
+    - id: node1
+      addr: 127.0.0.1:9001
+    - id: node2
+      addr: 127.0.0.1:9002
+    - id: node3
+      addr: 127.0.0.1:9003
+logging:
+  level: INFO
+  file: logs/aether.log
